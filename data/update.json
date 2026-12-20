@@ -5,6 +5,14 @@
     "cover": "https://ranobevault.github.io/novels/covers/yEvaMrheD.jpg",
     "reason": "Vol.1 Ch.1 added",
     "url": "series.html?id=witch-on-the-holy-night",
+    "timestamp": "2026-12-20T05:16:44.066Z"
+  },
+  {
+    "series_id": "witch-on-the-holy-night",
+    "title": "Witch on the Holy Night",
+    "cover": "https://ranobevault.github.io/novels/covers/yEvaMrheD.jpg",
+    "reason": "Vol.1 Ch.1 added",
+    "url": "series.html?id=witch-on-the-holy-night",
     "timestamp": "2026-12-20T05:15:17.330Z"
   },
   {
@@ -150,13 +158,5 @@
     "reason": "Vol.3 Ch.10 added",
     "url": "series.html?id=valkyrie-bullet",
     "timestamp": "2026-12-01T12:56:37.835Z"
-  },
-  {
-    "series_id": "valkyrie-bullet",
-    "title": "Valkyrie Bullet",
-    "cover": "https://i.imgur.com/b6Vd69k.jpeg",
-    "reason": "Vol.3 Ch.9 added",
-    "url": "series.html?id=valkyrie-bullet",
-    "timestamp": "2026-12-01T12:54:30.753Z"
   }
 ]
