@@ -3,6 +3,14 @@
     "series_id": "valkyrie-bullet",
     "title": "Valkyrie Bullet",
     "cover": "https://i.imgur.com/b6Vd69k.jpeg",
+    "reason": "Vol.3 Ch.14 added",
+    "url": "series.html?id=valkyrie-bullet",
+    "timestamp": "2026-12-22T06:04:50.430Z"
+  },
+  {
+    "series_id": "valkyrie-bullet",
+    "title": "Valkyrie Bullet",
+    "cover": "https://i.imgur.com/b6Vd69k.jpeg",
     "reason": "Vol.3 Ch.13 added",
     "url": "series.html?id=valkyrie-bullet",
     "timestamp": "2026-12-22T06:02:41.094Z"
@@ -150,13 +158,5 @@
     "reason": "Vol.1 Ch.2 added",
     "url": "series.html?id=when-i-picked-up-an-insanely-pretty-downer-type-girl-outside-my-front-door",
     "timestamp": "2026-12-12T10:43:53.935Z"
-  },
-  {
-    "series_id": "when-i-picked-up-an-insanely-pretty-downer-type-girl-outside-my-front-door",
-    "title": "When I Picked Up an Insanely Pretty Downer-Type Girl Outside My Front Door",
-    "cover": "https://ranobevault.github.io/novels/covers/4FyJJ40QY.jpg",
-    "reason": "Vol.1 Ch.2 added",
-    "url": "series.html?id=when-i-picked-up-an-insanely-pretty-downer-type-girl-outside-my-front-door",
-    "timestamp": "2026-12-12T10:40:23.568Z"
   }
 ]
