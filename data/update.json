@@ -1,5 +1,13 @@
 [
   {
+    "series_id": "witch-on-the-holy-night",
+    "title": "Witch on the Holy Night",
+    "cover": "https://ranobevault.github.io/novels/covers/yEvaMrheD.jpg",
+    "reason": "Vol.1 Ch.1 added",
+    "url": "series.html?id=witch-on-the-holy-night",
+    "timestamp": "2026-12-27T10:35:42.341Z"
+  },
+  {
     "series_id": "wait-is-that-tyrant-teacher-going-to-be-my-sister",
     "title": "Wait, Is That Tyrant Teacher Going to Be My Sister?",
     "cover": "https://ranobevault.github.io/novels/covers/NzL7xv4ZD.jpg",
@@ -150,13 +158,5 @@
     "reason": "Vol.1 Ch.1 added",
     "url": "series.html?id=witch-on-the-holy-night",
     "timestamp": "2026-12-20T05:15:17.330Z"
-  },
-  {
-    "series_id": "witch-on-the-holy-night",
-    "title": "Witch on the Holy Night",
-    "cover": "https://ranobevault.github.io/novels/covers/yEvaMrheD.jpg",
-    "reason": "Volume 1 Chapter 1 added",
-    "url": "series.html?id=witch-on-the-holy-night",
-    "timestamp": "2026-12-20T05:01:06.368Z"
   }
 ]
