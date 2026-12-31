@@ -1,5 +1,13 @@
 [
   {
+    "series_id": "wait-is-that-tyrant-teacher-going-to-be-my-sister",
+    "title": "Wait, Is That Tyrant Teacher Going to Be My Sister?",
+    "cover": "https://ranobevault.github.io/novels/covers/NzL7xv4ZD.jpg",
+    "reason": "Vol.2 Ch.5 added",
+    "url": "series.html?id=wait-is-that-tyrant-teacher-going-to-be-my-sister",
+    "timestamp": "2026-12-31T11:14:39.409Z"
+  },
+  {
     "series_id": "isekai-is-surprisingly-kind-to-me",
     "title": "Isekai Is Surprisingly Kind To Me?",
     "cover": "https://ranobevault.github.io/novels/covers/2Us5DoD6U.jpg",
@@ -150,13 +158,5 @@
     "reason": "Vol.1 Ch.8 added",
     "url": "series.html?id=the-gyal-who-visits-my-place-daily-has-zero-distance-yet-she-s-far-from-kind",
     "timestamp": "2026-12-23T06:23:48.314Z"
-  },
-  {
-    "series_id": "valkyrie-bullet",
-    "title": "Valkyrie Bullet",
-    "cover": "https://i.imgur.com/b6Vd69k.jpeg",
-    "reason": "Vol.3 Ch.14 added",
-    "url": "series.html?id=valkyrie-bullet",
-    "timestamp": "2026-12-22T06:06:27.512Z"
   }
 ]
